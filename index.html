@@ -3,150 +3,226 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Puja Banik | Applied Machine Learning & Data Analytics</title>
-  <meta name="description" content="Portfolio of Puja Banik - Data Analytics, Applied Machine Learning, GNN Fraud Detection, and Causal AI Engineer.">
+  <title>Puja Banik | Portfolio</title>
+  <meta name="description" content="Portfolio of Puja Banik - Computer Science Graduate from BRAC University.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
   <style>
     :root {
-      --primary: #2563eb;
-      --primary-dark: #1d4ed8;
-      --primary-light: #eff6ff;
-      --slate-900: #0f172a;
-      --slate-800: #1e293b;
-      --slate-700: #334155;
-      --slate-600: #475569;
-      --slate-400: #94a3b8;
-      --slate-200: #e2e8f0;
-      --slate-100: #f1f5f9;
+      /* Executive Forest Emerald & Warm Titanium Palette (No Blue) */
+      --primary: #111827;          /* Charcoal Black */
+      --accent: #0f766e;           /* Deep Forest Emerald / Teal */
+      --accent-hover: #115e59;
+      --accent-soft: #f0fdfa;
+      --accent-border: #99f6e4;
+      --slate-900: #111827;
+      --slate-800: #1f2937;
+      --slate-700: #374151;
+      --slate-600: #4b5563;
+      --slate-400: #9ca3af;
+      --slate-200: #e5e7eb;
+      --slate-100: #f9fafb;
       --bg: #ffffff;
       --bg-alt: #f8fafc;
       --card-bg: #ffffff;
-      --border: #e2e8f0;
+      --border: #e5e7eb;
       --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-      --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-      --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 4px 14px -2px rgba(17, 24, 39, 0.06), 0 2px 6px -1px rgba(17, 24, 39, 0.03);
+      --shadow-lg: 0 12px 24px -4px rgba(17, 24, 39, 0.08);
       --radius: 12px;
-      --radius-sm: 8px;
+      --radius-sm: 6px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg);
       color: var(--slate-700);
-      line-height: 1.6;
+      line-height: 1.65;
       scroll-behavior: smooth;
     }
-    .container { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+    .container { width: 100%; max-width: 1080px; margin: 0 auto; padding: 0 24px; }
 
+    /* Navigation */
     nav {
       position: sticky; top: 0; background: rgba(255, 255, 255, 0.92);
-      backdrop-filter: blur(10px); z-index: 1000; border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(12px); z-index: 1000; border-bottom: 1px solid var(--border);
     }
-    .nav-inner { display: flex; justify-content: space-between; align-items: center; height: 70px; }
-    .nav-logo { font-weight: 800; font-size: 1.25rem; color: var(--slate-900); text-decoration: none; letter-spacing: -0.5px; }
-    .nav-logo span { color: var(--primary); }
-    .nav-links { display: flex; gap: 22px; list-style: none; align-items: center; }
-    .nav-links a { text-decoration: none; color: var(--slate-600); font-weight: 500; font-size: 0.95rem; transition: color 0.2s ease; }
-    .nav-links a:hover { color: var(--primary); }
+    .nav-inner { display: flex; justify-content: space-between; align-items: center; height: 68px; }
+    .nav-logo { font-weight: 800; font-size: 1.25rem; color: var(--slate-900); text-decoration: none; letter-spacing: -0.4px; }
+    .nav-logo span { color: var(--accent); }
+    .nav-links { display: flex; gap: 24px; list-style: none; align-items: center; }
+    .nav-links a { text-decoration: none; color: var(--slate-600); font-weight: 500; font-size: 0.92rem; transition: color 0.2s ease; }
+    .nav-links a:hover { color: var(--accent); }
+    
     .btn {
-      display: inline-flex; align-items: center; gap: 8px; background: var(--primary);
+      display: inline-flex; align-items: center; gap: 8px; background: var(--slate-900);
       color: white !important; padding: 9px 18px; border-radius: var(--radius-sm);
-      font-weight: 600; font-size: 0.9rem; transition: all 0.2s ease; text-decoration: none; border: none; cursor: pointer;
+      font-weight: 600; font-size: 0.88rem; transition: all 0.2s ease; text-decoration: none; border: 1px solid transparent;
     }
-    .btn:hover { background: var(--primary-dark); transform: translateY(-1px); }
-    .btn-outline { background: transparent; color: var(--slate-800) !important; border: 1px solid var(--border); }
-    .btn-outline:hover { background: var(--slate-100); border-color: var(--slate-400); }
+    .btn:hover { background: #1f2937; transform: translateY(-1px); }
+    .btn-primary { background: var(--accent); color: white !important; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-outline { background: white; color: var(--slate-800) !important; border: 1px solid var(--border); }
+    .btn-outline:hover { background: var(--slate-100); }
     .btn-linkedin { background: #0a66c2; color: white !important; }
     .btn-linkedin:hover { background: #084e96; }
 
-    .hero { padding: 75px 0 60px; background: radial-gradient(circle at 10% 20%, rgba(37, 99, 235, 0.05) 0%, rgba(255, 255, 255, 1) 90%); }
+    /* Hero Section */
+    .hero {
+      padding: 70px 0 65px;
+      background: linear-gradient(180deg, #f0fdfa 0%, #ffffff 100%);
+      border-bottom: 1px solid var(--border);
+    }
     .hero-content { display: grid; grid-template-columns: 1.35fr 1fr; gap: 48px; align-items: center; }
     .status-badge {
       display: inline-flex; align-items: center; gap: 8px; background: #ecfdf5; color: #065f46;
-      border: 1px solid #a7f3d0; padding: 4px 12px; border-radius: 9999px; font-size: 0.85rem; font-weight: 600; margin-bottom: 20px;
+      border: 1px solid #a7f3d0; padding: 4px 12px; border-radius: 9999px; font-size: 0.82rem; font-weight: 600; margin-bottom: 20px;
     }
-    .status-dot { width: 8px; height: 8px; background: #10b981; border-radius: 50%; animation: pulse 2s infinite; }
-    @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.4; } 100% { opacity: 1; } }
-    .hero-title { font-size: 2.75rem; font-weight: 800; color: var(--slate-900); line-height: 1.2; letter-spacing: -1px; margin-bottom: 16px; }
-    .hero-title span { color: var(--primary); }
-    .hero-subtitle { font-size: 1.12rem; color: var(--slate-600); margin-bottom: 26px; line-height: 1.6; }
+    .status-dot { width: 7px; height: 7px; background: #10b981; border-radius: 50%; }
+    .hero-title { font-size: 2.6rem; font-weight: 800; color: var(--slate-900); line-height: 1.22; letter-spacing: -0.8px; margin-bottom: 16px; }
+    .hero-title span { color: var(--accent); }
+    .hero-subtitle { font-size: 1.08rem; color: var(--slate-600); margin-bottom: 28px; line-height: 1.65; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
+    /* Photo Wrap */
     .hero-photo-wrap { display: flex; justify-content: center; position: relative; }
-    .hero-photo-card { position: relative; background: white; padding: 10px; border-radius: 20px; box-shadow: var(--shadow-lg); border: 1px solid var(--border); }
-    .hero-photo { width: 270px; height: 340px; border-radius: 14px; object-fit: cover; display: block; background: #e2e8f0; }
-    .photo-floating-card {
-      position: absolute; bottom: -15px; left: -20px; background: white; padding: 10px 16px;
-      border-radius: var(--radius-sm); box-shadow: var(--shadow-md); border: 1px solid var(--border);
-      display: flex; align-items: center; gap: 10px;
+    .hero-photo-container {
+      position: relative;
+      background: white;
+      padding: 8px;
+      border-radius: 16px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border);
     }
-    .floating-card-icon { font-size: 1.4rem; }
-    .floating-card-text { font-size: 0.8rem; line-height: 1.3; font-weight: 700; color: var(--slate-900); }
-    .floating-card-text span { display: block; font-weight: 500; color: var(--slate-600); }
+    .hero-photo {
+      width: 260px;
+      height: 330px;
+      border-radius: 10px;
+      object-fit: cover;
+      object-position: center 15%;
+      display: block;
+      background: #f1f5f9;
+    }
+    .photo-floating-card {
+      position: absolute;
+      bottom: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: white;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+    }
+    .floating-card-icon { font-size: 1.05rem; }
+    .floating-card-text { font-size: 0.82rem; font-weight: 700; color: var(--slate-900); }
 
-    section { padding: 70px 0; }
-    .section-header { margin-bottom: 36px; }
-    .section-kicker { font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--primary); margin-bottom: 8px; }
-    .section-title { font-size: 1.95rem; font-weight: 800; color: var(--slate-900); letter-spacing: -0.5px; }
+    /* Sections */
+    section { padding: 65px 0; }
+    .section-header { margin-bottom: 34px; }
+    .section-kicker { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px; color: var(--accent); margin-bottom: 6px; }
+    .section-title { font-size: 1.85rem; font-weight: 800; color: var(--slate-900); letter-spacing: -0.5px; }
 
-    .research-card { background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%); color: white; padding: 34px; border-radius: var(--radius); box-shadow: var(--shadow-md); }
-    .research-badge { display: inline-block; background: rgba(255, 255, 255, 0.15); border: 1px solid rgba(255, 255, 255, 0.25); padding: 4px 12px; border-radius: 9999px; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 14px; }
-    .research-title { font-size: 1.4rem; font-weight: 700; margin-bottom: 10px; line-height: 1.4; }
-    .research-conf { color: #93c5fd; font-size: 0.92rem; margin-bottom: 18px; font-weight: 500; }
-    .research-highlights { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 22px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, 0.15); }
-    .highlight-item h4 { color: #60a5fa; font-size: 0.9rem; font-weight: 700; margin-bottom: 5px; }
-    .highlight-item p { font-size: 0.86rem; color: #e2e8f0; line-height: 1.5; }
+    /* Research Highlight Card */
+    .research-card {
+      background: linear-gradient(145deg, #134e4a 0%, #111827 100%);
+      color: white; padding: 34px; border-radius: var(--radius); box-shadow: var(--shadow-md);
+    }
+    .research-badge {
+      display: inline-block; background: rgba(15, 118, 110, 0.4); border: 1px solid rgba(45, 212, 191, 0.4);
+      color: #99f6e4; padding: 4px 12px; border-radius: 9999px; font-size: 0.78rem; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 14px;
+    }
+    .research-title { font-size: 1.35rem; font-weight: 700; margin-bottom: 8px; line-height: 1.4; }
+    .research-conf { color: #99f6e4; font-size: 0.9rem; margin-bottom: 18px; font-weight: 500; }
+    .research-highlights {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px;
+      margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    .highlight-item h4 { color: #5eead4; font-size: 0.88rem; font-weight: 700; margin-bottom: 4px; }
+    .highlight-item p { font-size: 0.84rem; color: #e5e7eb; line-height: 1.5; }
 
-    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; }
-    .project-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; justify-content: space-between; transition: all 0.2s ease; }
-    .project-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-3px); border-color: #cbd5e1; }
-    .project-top { margin-bottom: 18px; }
-    .project-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
-    .tag { font-size: 0.75rem; font-family: 'JetBrains Mono', monospace; padding: 3px 8px; border-radius: 4px; background: var(--slate-100); color: var(--slate-700); font-weight: 500; }
-    .tag-blue { background: #eff6ff; color: #1d4ed8; }
-    .project-title { font-size: 1.15rem; font-weight: 700; color: var(--slate-900); margin-bottom: 10px; line-height: 1.4; }
+    /* Projects Grid */
+    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; }
+    .project-card {
+      background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 24px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; justify-content: space-between;
+      transition: all 0.2s ease;
+    }
+    .project-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-2px); border-color: #cbd5e1; }
+    .project-top { margin-bottom: 16px; }
+    .project-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .tag {
+      font-size: 0.72rem; font-family: 'JetBrains Mono', monospace; padding: 2px 8px; border-radius: 4px;
+      background: var(--slate-100); color: var(--slate-700); font-weight: 500; border: 1px solid var(--slate-200);
+    }
+    .tag-emerald { background: var(--accent-soft); color: var(--accent); border-color: var(--accent-border); }
+    .project-title { font-size: 1.12rem; font-weight: 700; color: var(--slate-900); margin-bottom: 8px; line-height: 1.4; }
     .project-desc { font-size: 0.88rem; color: var(--slate-600); line-height: 1.6; }
-    .project-metrics { background: var(--bg-alt); border-left: 3px solid var(--primary); padding: 8px 12px; border-radius: 0 6px 6px 0; margin-top: 14px; font-size: 0.84rem; font-weight: 600; color: var(--slate-800); }
-    .project-links { display: flex; gap: 14px; padding-top: 16px; border-top: 1px solid var(--slate-100); }
-    .project-link { font-size: 0.85rem; font-weight: 600; color: var(--primary); text-decoration: none; display: inline-flex; align-items: center; gap: 4px; }
+    .project-metrics {
+      background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 7px 12px;
+      border-radius: 0 4px 4px 0; margin-top: 14px; font-size: 0.82rem; font-weight: 600; color: var(--slate-800);
+    }
+    .project-links { display: flex; gap: 14px; padding-top: 14px; border-top: 1px solid var(--slate-100); }
+    .project-link { font-size: 0.84rem; font-weight: 600; color: var(--accent); text-decoration: none; display: inline-flex; align-items: center; gap: 4px; }
     .project-link:hover { text-decoration: underline; }
 
-    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-    .skill-block { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
-    .skill-block h3 { font-size: 0.98rem; font-weight: 700; color: var(--slate-900); margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
-    .skill-pills { display: flex; flex-wrap: wrap; gap: 8px; }
-    .pill { background: var(--slate-100); color: var(--slate-800); font-size: 0.84rem; font-weight: 500; padding: 5px 12px; border-radius: 9999px; border: 1px solid var(--slate-200); }
+    /* Skills Grid */
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .skill-block { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; }
+    .skill-block h3 { font-size: 0.95rem; font-weight: 700; color: var(--slate-900); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+    .skill-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .pill {
+      background: var(--slate-100); color: var(--slate-800); font-size: 0.82rem; font-weight: 500;
+      padding: 4px 10px; border-radius: 9999px; border: 1px solid var(--slate-200);
+    }
 
-    .timeline { display: flex; flex-direction: column; gap: 18px; }
-    .timeline-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; display: flex; justify-content: space-between; align-items: flex-start; }
-    .timeline-title { font-size: 1.1rem; font-weight: 700; color: var(--slate-900); }
-    .timeline-sub { color: var(--primary); font-weight: 600; font-size: 0.95rem; margin-top: 2px; }
-    .timeline-body { color: var(--slate-600); font-size: 0.88rem; margin-top: 6px; }
-    .badge-timeline { background: #eff6ff; color: #1e40af; padding: 4px 10px; border-radius: 6px; font-size: 0.8rem; font-weight: 600; white-space: nowrap; }
+    /* Timeline & Education */
+    .timeline { display: flex; flex-direction: column; gap: 16px; }
+    .timeline-card {
+      background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 22px; display: flex; justify-content: space-between; align-items: flex-start;
+    }
+    .timeline-title { font-size: 1.05rem; font-weight: 700; color: var(--slate-900); }
+    .timeline-sub { color: var(--accent); font-weight: 600; font-size: 0.92rem; margin-top: 2px; }
+    .timeline-body { color: var(--slate-600); font-size: 0.86rem; margin-top: 5px; }
+    .badge-timeline {
+      background: var(--accent-soft); color: var(--accent); padding: 3px 9px; border-radius: 4px;
+      font-size: 0.78rem; font-weight: 600; white-space: nowrap; border: 1px solid var(--accent-border);
+    }
 
-    .contact-card { background: linear-gradient(135deg, var(--slate-900) 0%, var(--slate-800) 100%); color: white; border-radius: 20px; padding: 48px; text-align: center; margin-top: 40px; }
-    .contact-title { font-size: 2rem; font-weight: 800; margin-bottom: 12px; }
-    .contact-subtitle { color: var(--slate-400); max-width: 550px; margin: 0 auto 28px; font-size: 1rem; }
-    .contact-buttons { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
-    footer { padding: 40px 0; text-align: center; border-top: 1px solid var(--border); color: var(--slate-400); font-size: 0.85rem; }
+    /* Contact Card */
+    .contact-card {
+      background: linear-gradient(145deg, #134e4a 0%, #111827 100%);
+      color: white; border-radius: 16px; padding: 44px; text-align: center; margin-top: 30px;
+    }
+    .contact-title { font-size: 1.9rem; font-weight: 800; margin-bottom: 10px; }
+    .contact-subtitle { color: #d1d5db; max-width: 520px; margin: 0 auto 26px; font-size: 0.95rem; }
+    .contact-buttons { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    
+    footer { padding: 36px 0; text-align: center; border-top: 1px solid var(--border); color: var(--slate-400); font-size: 0.82rem; }
 
     @media (max-width: 768px) {
       .hero-content { grid-template-columns: 1fr; text-align: center; }
       .hero-actions { justify-content: center; }
-      .photo-floating-card { bottom: -10px; left: 50%; transform: translateX(-50%); white-space: nowrap; }
-      .timeline-card { flex-direction: column; gap: 10px; }
+      .timeline-card { flex-direction: column; gap: 8px; }
       .nav-links { display: none; }
     }
   </style>
 </head>
 <body>
+
+  <!-- Navigation -->
   <nav>
     <div class="container nav-inner">
-      <a href="#" class="nav-logo">Puja<span>.ML</span></a>
+      <a href="#" class="nav-logo">Puja <span>Banik</span></a>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#research">Research</a></li>
@@ -158,33 +234,36 @@
     </div>
   </nav>
 
+  <!-- Hero Section -->
   <header class="hero" id="about">
     <div class="container hero-content">
       <div class="hero-text">
         <div class="status-badge"><span class="status-dot"></span> Available for Full-Time Roles</div>
         <h1 class="hero-title">Hi, I'm <span>Puja Banik</span></h1>
         <p class="hero-subtitle">
-          Data Analytics & Applied Machine Learning Engineer specializing in <strong>Financial Fraud Detection, Graph Neural Networks (GNNs), and Causal Decision AI</strong>. Author of a peer-reviewed paper at <strong>iCACCESS 2026</strong>.
+          Computer Science graduate from BRAC University with a strong foundation in <strong>Data Analytics, Machine Learning, and Software Development</strong>. Skilled in transforming complex datasets into actionable insights and building reliable, data-driven applications.
         </p>
         <div class="hero-actions">
           <a href="https://www.linkedin.com/in/puja-banik-741a70304/" target="_blank" class="btn btn-linkedin">LinkedIn Profile</a>
           <a href="https://github.com/pbanik909" target="_blank" class="btn btn-outline">GitHub (pbanik909)</a>
           <a href="Puja_Banik_CV.pdf" download class="btn btn-outline">Download CV (PDF)</a>
-          <a href="mailto:pbanik846@gmail.com" class="btn">Email Me</a>
+          <a href="mailto:pbanik846@gmail.com" class="btn btn-primary">Email Me</a>
         </div>
       </div>
       <div class="hero-photo-wrap">
-        <div class="hero-photo-card">
-          <img src="avatar.png" alt="Puja Banik" class="hero-photo" onerror="this.onerror=null; this.src='avatar.png';">
+        <div class="hero-photo-container">
+          <!-- Permanent Fallback to avatar.png or embedded image -->
+          <img src="avatar.png" alt="Puja Banik" class="hero-photo">
           <div class="photo-floating-card">
             <span class="floating-card-icon">🎓</span>
-            <div class="floating-card-text">BRAC University<span>Coursework Done • Defense Pending</span></div>
+            <span class="floating-card-text">BRAC University</span>
           </div>
         </div>
       </div>
     </div>
   </header>
 
+  <!-- Research Highlight -->
   <section id="research" style="background-color: var(--bg-alt);">
     <div class="container">
       <div class="section-header">
@@ -193,9 +272,9 @@
       </div>
       <div class="research-card">
         <div class="research-badge">iCACCESS 2026 • Paper ID 377</div>
-        <h3 class="research-title">Graph-Enhanced Causal Reinforcement Learning for Proactive Customer Retention</h3>
+        <h3 class="research-title">Graph-Enhanced Causal Reinforcement Learning for Customer Retention</h3>
         <p class="research-conf">2nd Int. Conf. on Advances in Computing, Communication, Electrical, and Smart Systems (ULAB, Dhaka)</p>
-        <p style="color: #cbd5e1; font-size: 0.95rem; line-height: 1.6;">
+        <p style="color: #e5e7eb; font-size: 0.92rem; line-height: 1.6;">
           Engineered an end-to-end retention framework combining Graph Neural Networks for customer state representation, causal uplift estimation, and offline reinforcement learning. Validated policies against KuaiRec's 1,411-user × 3,327-item ground-truth matrix.
         </p>
         <div class="research-highlights">
@@ -208,14 +287,15 @@
             <p>Applied permutation testing (p ≥ 0.14) to diagnose baseline policy dominance and prevent overfitting.</p>
           </div>
           <div class="highlight-item">
-            <h4>Enterprise Application</h4>
-            <p>Designed specifically for targeted intervention in banking, fintech, and telecommunications.</p>
+            <h4>Enterprise Impact</h4>
+            <p>Designed specifically for targeted customer retention campaigns and commercial churn prevention.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- Featured Projects -->
   <section id="projects">
     <div class="container">
       <div class="section-header">
@@ -226,8 +306,8 @@
         <div class="project-card">
           <div class="project-top">
             <div class="project-tags">
-              <span class="tag tag-blue">PyTorch</span>
-              <span class="tag tag-blue">PyG (GNNs)</span>
+              <span class="tag tag-emerald">PyTorch</span>
+              <span class="tag tag-emerald">PyG (GNNs)</span>
               <span class="tag">Fraud Detection</span>
             </div>
             <h3 class="project-title">GNN Fraud Detection on Bitcoin Transaction Graphs</h3>
@@ -243,8 +323,8 @@
         <div class="project-card">
           <div class="project-top">
             <div class="project-tags">
-              <span class="tag tag-blue">MobileNetV2</span>
-              <span class="tag tag-blue">Scikit-learn</span>
+              <span class="tag tag-emerald">MobileNetV2</span>
+              <span class="tag tag-emerald">Scikit-learn</span>
               <span class="tag">Computer Vision</span>
             </div>
             <h3 class="project-title">Fruit Freshness Classification & Leakage Audit</h3>
@@ -260,9 +340,9 @@
         <div class="project-card">
           <div class="project-top">
             <div class="project-tags">
-              <span class="tag tag-blue">Transformers</span>
-              <span class="tag tag-blue">VAE</span>
-              <span class="tag tag-blue">RLHF</span>
+              <span class="tag tag-emerald">Transformers</span>
+              <span class="tag tag-emerald">VAE</span>
+              <span class="tag tag-emerald">RLHF</span>
             </div>
             <h3 class="project-title">Symbolic Music Generation & Model Optimization</h3>
             <p class="project-desc">
@@ -295,6 +375,7 @@
     </div>
   </section>
 
+  <!-- Technical Skills -->
   <section id="skills" style="background-color: var(--bg-alt);">
     <div class="container">
       <div class="section-header">
@@ -303,69 +384,69 @@
       </div>
       <div class="skills-grid">
         <div class="skill-block">
-          <h3>📊 Data & Analytics</h3>
+          <h3>📊 Languages & Big Data</h3>
           <div class="skill-pills">
             <span class="pill">Python</span>
-            <span class="pill">SQL (MySQL)</span>
+            <span class="pill">SQL (MySQL & Window Functions)</span>
+            <span class="pill">PySpark basics</span>
             <span class="pill">pandas</span>
             <span class="pill">NumPy</span>
-            <span class="pill">Matplotlib / Seaborn</span>
-            <span class="pill">Jupyter Notebooks</span>
           </div>
         </div>
         <div class="skill-block">
-          <h3>🤖 Machine Learning</h3>
+          <h3>📈 BI & Data Visualization</h3>
+          <div class="skill-pills">
+            <span class="pill">Power BI</span>
+            <span class="pill">Tableau basics</span>
+            <span class="pill">Matplotlib</span>
+            <span class="pill">Seaborn</span>
+            <span class="pill">EDA (Exploratory Analysis)</span>
+          </div>
+        </div>
+        <div class="skill-block">
+          <h3>🤖 Machine Learning & Analytics</h3>
           <div class="skill-pills">
             <span class="pill">Scikit-learn</span>
             <span class="pill">XGBoost</span>
-            <span class="pill">Random Forest</span>
-            <span class="pill">Temporal Validation</span>
-            <span class="pill">Class Imbalance (F1/PR)</span>
-            <span class="pill">Ablation Studies</span>
+            <span class="pill">Customer Churn Prediction</span>
+            <span class="pill">A/B Testing</span>
+            <span class="pill">Class Imbalance (Precision/Recall)</span>
           </div>
         </div>
         <div class="skill-block">
           <h3>🧠 Deep Learning & GNNs</h3>
           <div class="skill-pills">
             <span class="pill">PyTorch</span>
-            <span class="pill">PyTorch Geometric</span>
-            <span class="pill">GCN / GraphSAGE / GAT</span>
+            <span class="pill">PyTorch Geometric (GCN/GAT)</span>
             <span class="pill">MobileNetV2</span>
+            <span class="pill">Transfer Learning</span>
             <span class="pill">Transformers</span>
-            <span class="pill">VAEs & LSTMs</span>
           </div>
         </div>
         <div class="skill-block">
-          <h3>🎯 Causal & Decision AI</h3>
+          <h3>🎯 Causal AI & Decision Support</h3>
           <div class="skill-pills">
-            <span class="pill">Causal Uplift</span>
-            <span class="pill">Offline RL</span>
-            <span class="pill">Doubly Robust / SNIPW</span>
-            <span class="pill">RLHF</span>
-            <span class="pill">Permutation Tests</span>
+            <span class="pill">Causal Uplift Estimation</span>
+            <span class="pill">Offline Reinforcement Learning</span>
+            <span class="pill">Doubly Robust Evaluation</span>
+            <span class="pill">Permutation Significance Tests</span>
           </div>
         </div>
         <div class="skill-block">
-          <h3>💻 Web & Engineering</h3>
+          <h3>💻 Tools & Engineering</h3>
           <div class="skill-pills">
-            <span class="pill">PHP & Laravel</span>
-            <span class="pill">HTML5 / CSS3</span>
             <span class="pill">Git / GitHub</span>
             <span class="pill">Linux</span>
-            <span class="pill">REST APIs</span>
-          </div>
-        </div>
-        <div class="skill-block">
-          <h3>📜 Certified Specializations</h3>
-          <div class="skill-pills">
-            <span class="pill">IBM Data Engineering</span>
-            <span class="pill">DeepLearning.AI MLOps</span>
+            <span class="pill">PHP & Laravel</span>
+            <span class="pill">RESTful APIs</span>
+            <span class="pill">VS Code</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- Education -->
   <section id="education">
     <div class="container">
       <div class="section-header">
@@ -378,7 +459,7 @@
             <h3 class="timeline-title">B.Sc. in Computer Science</h3>
             <div class="timeline-sub">BRAC University, Dhaka</div>
             <p class="timeline-body">
-              <strong>Coursework Completed • Thesis Defense in Progress</strong> (Available for Immediate Full-Time Role)<br>
+              <strong>Coursework Completed • Thesis Defense Pending</strong> (Available for Immediate Full-Time Role)<br>
               <em>Key Coursework:</em> Machine Learning, Deep Learning, Database Systems, Computer Networks, Operating Systems, Cryptography.
             </p>
           </div>
@@ -404,18 +485,19 @@
     </div>
   </section>
 
-  <section id="contact" style="padding-bottom: 80px;">
+  <!-- Contact CTA -->
+  <section id="contact" style="padding-bottom: 75px;">
     <div class="container">
       <div class="contact-card">
         <h2 class="contact-title">Let's Connect & Work Together</h2>
         <p class="contact-subtitle">
-          I am actively seeking entry-level opportunities as a Data Analyst, Risk/Fraud Analyst, or Applied ML Engineer in banking, fintech, or telecom.
+          I am actively seeking entry-level opportunities across Data Analytics, Technology, and Applied Problem Solving in telecom, banking, and fintech.
         </p>
         <div class="contact-buttons">
           <a href="https://www.linkedin.com/in/puja-banik-741a70304/" target="_blank" class="btn btn-linkedin">🔗 Connect on LinkedIn</a>
-          <a href="mailto:pbanik846@gmail.com" class="btn">📧 Email: pbanik846@gmail.com</a>
-          <a href="tel:+8801739110809" class="btn btn-outline" style="color: white !important; border-color: rgba(255,255,255,0.3);">📞 +880 1739-110809</a>
-          <a href="https://github.com/pbanik909" target="_blank" class="btn btn-outline" style="color: white !important; border-color: rgba(255,255,255,0.3);">💻 GitHub (pbanik909)</a>
+          <a href="mailto:pbanik846@gmail.com" class="btn btn-primary">📧 Email: pbanik846@gmail.com</a>
+          <a href="tel:+8801739110809" class="btn btn-outline" style="color: white !important; border-color: rgba(255,255,255,0.25); background: transparent;">📞 +880 1739-110809</a>
+          <a href="https://github.com/pbanik909" target="_blank" class="btn btn-outline" style="color: white !important; border-color: rgba(255,255,255,0.25); background: transparent;">💻 GitHub (pbanik909)</a>
         </div>
       </div>
     </div>
@@ -426,5 +508,6 @@
       <p>© 2026 Puja Banik. Built with clean HTML & CSS for high performance.</p>
     </div>
   </footer>
+
 </body>
 </html>
